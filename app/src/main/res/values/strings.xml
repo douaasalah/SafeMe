@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SafeMe</string>
+    <string name="app_tagline">Votre Assistant de Sécurité Personnelle</string>
+    <string name="welcome_title">Bienvenue sur SafeMe</string>
+    <string name="safety_status_ok">Vous êtes en sécurité. En cas d\'urgence, appuyez sur SOS.</string>
+
+    <!-- Quick Actions / Features -->
+    <string name="title_sos">SOS</string>
+    <string name="title_emergency_contacts">Contacts d\'Urgence</string>
+    <string name="desc_emergency_contacts">Gérer et appeler rapidement vos contacts de confiance</string>
+
+    <string name="title_emergency_numbers">Numéros d\'Urgence (Tunisie)</string>
+    <string name="desc_emergency_numbers">Accès direct aux secours (Police 197, Pompiers 198, SAMU 190)</string>
+
+    <string name="title_safety_tips">Conseils de Sécurité</string>
+    <string name="desc_safety_tips">Guide des gestes réflexes et premiers secours</string>
+
+    <!-- Contacts Activity -->
+    <string name="add_contact">Ajouter un contact</string>
+    <string name="no_contacts_title">Aucun contact d\'urgence</string>
+    <string name="no_contacts_desc">Ajoutez vos proches pour les contacter rapidement en cas d\'urgence.</string>
+    <string name="contacts_banner">Vos contacts enregistrés localement sur cet appareil</string>
+    <string name="contact_name_hint">Nom complet</string>
+    <string name="contact_phone_hint">Numéro de téléphone</string>
+    <string name="contact_category_hint">Relation (Famille, Ami, etc.)</string>
+    <string name="btn_save">Enregistrer</string>
+    <string name="btn_cancel">Annuler</string>
+    <string name="btn_call">Appeler</string>
+    <string name="btn_delete">Supprimer</string>
+    <string name="confirm_delete_title">Supprimer le contact</string>
+    <string name="confirm_delete_msg">Êtes-vous sûr de vouloir supprimer ce contact d\'urgence ?</string>
+    <string name="fill_required_fields">Veuillez remplir tous les champs obligatoires.</string>
+    <string name="contact_added">Contact ajouté avec succès !</string>
+    <string name="contact_deleted">Contact supprimé.</string>
+
+    <!-- Emergency Numbers Activity -->
+    <string name="emergency_numbers_header">Appel rapide des services de secours officiels en Tunisie</string>
+
+    <!-- Safety Tips Activity -->
+    <string name="safety_tips_header">Guide pratique des gestes d\'urgence</string>
+
+    <!-- Dialog SOS -->
+    <string name="sos_dialog_title">ALERTE SOS</string>
+    <string name="sos_dialog_msg">Voulez-vous appeler un contact d\'urgence ou un service de secours ?</string>
+    <string name="sos_call_first_contact">Appeler le contact principal</string>
+    <string name="sos_view_contacts">Voir les contacts</string>
+    <string name="sos_call_197">Appeler la Police Secours (197)</string>
+    <string name="sos_call_198">Appeler la Protection Civile (198)</string>
+    <string name="sos_call_190">Appeler le SAMU (190)</string>
+</resources>
